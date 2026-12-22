@@ -127,6 +127,7 @@ Photo by <a href="https://unsplash.com/de/@saj_shafique?utm_source=unsplash&utm_
 - [The Lives of Four Imams by Sh. Omar Suleiman](https://www.youtube.com/playlist?list=PLjehxxa7GZWCVtlumQZsc2TlZe-DM7EwF) - `YouTube Playlist`.
 - [The Muslim Marriage Guide](https://www.muslim-library.com/dl/books/English_The_Muslim_Marriage_Guide.pdf) - Helpful guide detailing a lot of things to do with married life `PDF`.
 - [Umrah Training](https://www.youtube.com/playlist?list=PLu2sJP0jOreU_EqIfwny2xXSR70xfQ2HU) - Covers the basics of doing Umrah as well as practical tips like what to pack and which documents to bring `YouTube Playlist`.
+- [WaqtTools](https://waqttools.com/methodology/) - Free prayer times for 5,847 cities, with calculation methods and methodology explained. `Website`
 - [Yaqeen Institute](https://www.youtube.com/c/YaqeenInstituteforIslamicResearch/search) - `YouTube Channel`.
 - [Zakat Compass](https://myzakatcompass.com/) - Free zakat calculator with live gold and silver nisab in many currencies, plus prayer times, Qibla compass, and Quran translations `Website`.
 
